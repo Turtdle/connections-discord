@@ -1,0 +1,14 @@
+Step 2 of 2: choose the WORDS for Connections puzzle #{{no}} ({{date}}).
+
+The categories are fixed:
+{{categories}}
+
+For each category choose exactly 4 words. Requirements:
+- 16 distinct words in total, uppercase, 1-2 words each.
+- Plain English only: no titles, character names, brand or product names, celebrities, teams, or other pop-culture references — even as red herrings.
+- Weave in red herrings: several words should look like they belong to one of the OTHER four categories at first glance, while being unambiguous members of their own under the intended reading.
+- Verify every word against every other category and remove any that genuinely fits two.
+- Currency check: for every word, and for every fill-in phrase it forms, ask "would a 20-year-old say this today without thinking?" If not — dated, quaint, literary, dictionary-only — replace it. No old-people talk.
+- Keep the category names as given (you may tighten wording slightly if it makes the connection more precise).
+
+Think through the red herrings carefully before answering, then output the JSON.

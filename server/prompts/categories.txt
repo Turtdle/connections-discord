@@ -1,0 +1,16 @@
+Step 1 of 2: choose the four CATEGORIES for Connections puzzle #{{no}} ({{date}}). Do not pick words yet.
+
+Pick one category per difficulty: EASY (level 0), MEDIUM (level 1), MEDIUM-HARD (level 2), HARD (level 3). The hard one must be a wordplay mechanic. If you choose a fill-in pattern ("___ X" / "X ___"), pick a shared piece with at least four genuinely everyday, current compounds — if you can only reach four by including dated or obscure ones, choose a different mechanic.
+
+No pop culture anywhere: no entertainment, celebrities, brands, franchises, teams or fictional names. Stick to everyday life, nature, food, the body, science, geography, math, common history, and the English language. STEM categories are welcome and can go as deep as late high school / early college (elements, geometry, algebra and calculus terms, units, astronomy, biology, physics, programming basics) — that level of knowledge is fair, specialist knowledge is not.
+
+Today's variety brief — follow it unless it makes the puzzle worse:
+- Draw at least two of the four categories from these areas: {{inspiration}}.
+- Suggested HARD mechanic for today: {{hardMechanic}}.
+- Mix: {{shape}}.
+- Skip the well-worn classics (kinds of tea, shades of a color, homophones of letters or numbers, poker terms, things with keys) unless you give them a genuinely fresh twist.
+- Make the four feel like they belong to different worlds — not two food groups, not two "things that ___" groups — but choose them so they can plausibly share red-herring words.
+
+{{avoid}}
+
+For each category give its name, its level, and one sentence on why it fits that difficulty.
